@@ -6,6 +6,9 @@ const fs = require("fs");
 const crypto = require("crypto");
 const { localMcp, stdioBridge } = require("./mcp-bridge.js");
 
+// Same data folder as the older "No-Code Studio" builds, so projects saved there are still here after the rename.
+try { const old = path.join(app.getPath("appData"), "No-Code Studio"); if (fs.existsSync(old)) app.setPath("userData", old); } catch {}
+
 // ---- Integrations bridge (v1.0): API calls without CORS + OAuth with a loopback redirect ----
 const okUrl = (u) => { try { const x = new URL(u); return x.protocol === "https:" || x.protocol === "http:"; } catch { return false; } };
 
