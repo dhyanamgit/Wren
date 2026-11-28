@@ -1,0 +1,29 @@
+{
+  "name": "wren",
+  "private": true,
+  "license": "SEE LICENSE IN NOTICE",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "example": "node scripts/make-example.ts",
+    "compile": "node scripts/compile.ts",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "build:studio": "node apps/studio/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "framer-motion": "13.5.0",
+    "zustand": "5.0.16",
+    "lucide-react": "0.577.0",
+    "fflate": "0.8.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2",
+    "typescript": "5.6.3"
+  }
+}

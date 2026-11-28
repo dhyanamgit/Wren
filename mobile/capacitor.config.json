@@ -1,0 +1,8 @@
+{
+  "appId": "tech.osian.wren",
+  "appName": "Wren",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#F2F2F7"
+  }
+}
